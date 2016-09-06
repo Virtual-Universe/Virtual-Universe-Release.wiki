@@ -10,8 +10,23 @@ The commands listed are current as of Virtual Universe Version 1.0.2 - Release (
 | ------------------- | -------------------------------- |
 | set log level debug | Sets console log level to debug  |
 | set log level info  | Sets Console log level to info   |
-| run configurator    | runs the console's configurator  |
+| run configurator    | Runs the console's configurator  |
+| shutdown            | Shuts down the console           |
 
 1. Debug provides all info from both the info and debug level.  This level is primarily used for debugging problems.
 2. Info provides general information about what is happening with each service.  The consoles by default are set at info level.
 3. Configurator is the configuration wizard built into each console to help for easier configuration of your standalone or grid consoles or both.
+
+
+## **Commands for Grid Console**
+
+| Command             | About Command                      |
+| ------------------- | ---------------------------------- |
+| create estate       | Creates a new estate               |
+| create user         | Creates a new user account         |
+| load iar            | Loads a user inventory archive     |
+| money add           | Adds currency to a user's account  |
+| reset user password | Resets a user's password           |
+| save iar            | Saves a user inventory archive     |
+| set user level      | Sets the level of a user           |
+| update user info    | Updates a user's account info      |
