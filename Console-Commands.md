@@ -2,6 +2,8 @@
 
 Listed here are the commands for Virtual Universe for operation both in the grid and region consoles.  As new commands are added we will update this page.
 
+The commands listed are current as of Virtual Universe Version 1.0.2 - Release (June 15, 2016)  These commands may change over time and if this happens there will be notations made for everyone.
+
 ## **Console Log Levels for all consoles**
 
 | Command             | About Command                    |
