@@ -4,6 +4,11 @@ Listed here are the commands for Virtual Universe for operation both in the grid
 
 ## **Console Log Levels for all consoles**
 
+| Command             | About Command                    |
+| ------------------- | -------------------------------- |
+| set log level debug | Sets console log level to debug  |
+| set log level info  | Sets Console log level to info   |
+
 **Command**            **About Command**
 
 set log level info      Sets the console log level to information
