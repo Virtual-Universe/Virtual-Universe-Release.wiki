@@ -20,6 +20,8 @@ The commands listed are current as of Virtual Universe Version 1.0.2 - Release (
 
 ## **Commands for Grid Console**
 
+These commands are for the grid console.  (They also work in standalone mode)
+
 | Command             | About Command                      |
 | ------------------- | ---------------------------------- |
 | create estate       | Creates a new estate               |
