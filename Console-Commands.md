@@ -30,3 +30,18 @@ The commands listed are current as of Virtual Universe Version 1.0.2 - Release (
 | save iar            | Saves a user inventory archive     |
 | set user level      | Sets the level of a user           |
 | update user info    | Updates a user's account info      |
+
+
+## **Commands for Region Console**
+
+These commands are for the region console.  (They also work in standalone mode)
+
+| Command             | About Command                      |
+| ------------------- | ---------------------------------- |
+| change region       | Changes region in console          |
+| create region       | Creates a new region               |
+| delete region       | Deletes a region from the grid     |
+| load oar            | Loads a region archive file        |
+| save oar            | Saves a region archive file        |
+| terrain fill        | fills terrain to a certain height  |
+| update region info  | Updates the info of a region       |
