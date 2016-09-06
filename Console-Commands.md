@@ -8,6 +8,8 @@ Listed here are the commands for Virtual Universe for operation both in the grid
 | ------------------- | -------------------------------- |
 | set log level debug | Sets console log level to debug  |
 | set log level info  | Sets Console log level to info   |
+| run configurator    | runs the console's configurator  |
 
 1. Debug provides all info from both the info and debug level.  This level is primarily used for debugging problems.
 2. Info provides general information about what is happening with each service.  The consoles by default are set at info level.
+3. Configurator is the configuration wizard built into each console to help for easier configuration of your standalone or grid consoles or both.
