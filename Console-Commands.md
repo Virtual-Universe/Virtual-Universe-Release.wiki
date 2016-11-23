@@ -24,17 +24,18 @@ These commands work on all Virtual Universe consoles.
 
 These commands are for the grid console.  (They also work in standalone mode)
 
-| Command                  | About Command                      |
-| ------------------------ | ---------------------------------- |
-| clear default inventory  | Creates a new estate               |
-| create estate            | Creates a new estate               |
-| create user              | Creates a new user account         |
-| load iar                 | Loads a user inventory archive     |
-| money add                | Adds currency to a user's account  |
-| reset user password      | Resets a user's password           |
-| save iar                 | Saves a user inventory archive     |
-| set user level           | Sets the level of a user           |
-| update user info         | Updates a user's account info      |
+| Command                  | About Command                         |
+| ------------------------ | ------------------------------------- |
+| clear default inventory  | Creates a new estate                  |
+| create estate            | Creates a new estate                  |
+| create user              | Creates a new user account            |
+| load iar                 | Loads a user inventory archive        |
+| money add                | Adds currency to a user's account     |
+| reset user password      | Resets a user's password              |
+| save iar                 | Saves a user inventory archive        |
+| set user level           | Sets the level of a user              |
+| set user type            | Sets the type of a user i.e. Resident |
+| update user info         | Updates a user's account info         |
 
 Note 1: When clearing the default inventory with the clear default inventory command you will need to restart your grid for it to load your new default inventory.
 
