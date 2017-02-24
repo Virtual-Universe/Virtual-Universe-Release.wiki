@@ -26,7 +26,7 @@ These commands are for the grid console.  (They also work in standalone mode)
 
 | Command                  | About Command                         |
 | ------------------------ | ------------------------------------- |
-| clear default inventory  | Creates a new estate                  |
+| clear default inventory  | Clears the default inventory          |
 | create estate            | Creates a new estate                  |
 | create user              | Creates a new user account            |
 | load iar                 | Loads a user inventory archive        |
