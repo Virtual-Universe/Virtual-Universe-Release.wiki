@@ -1,7 +1,7 @@
-* Home
-* Changelog
-* Development Standards
+* [Home](https://github.com/Virtual-Universe/Virtual-Universe/wiki)
+* [Changelog](https://github.com/Virtual-Universe/Virtual-Universe/wiki/Changelog)
+* [Development Standards](https://github.com/Virtual-Universe/Virtual-Universe/wiki/Development-Standards)
 * Development Guide
-* FAQ
-* Virtual Universe User Guide
+* [F.A.Q.](https://github.com/Virtual-Universe/Virtual-Universe/wiki/FAQ)
+* [Virtual Universe User Guide](https://github.com/Virtual-Universe/Virtual-Universe/wiki/User-Guide)
 * Virtual Universe Scripting Wiki
