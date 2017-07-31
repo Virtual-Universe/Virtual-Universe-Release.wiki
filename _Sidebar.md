@@ -7,7 +7,7 @@
 * Development Guide
   * [Development Team Standards] (Development-Standards)
 * Frequently Asked Questions
-  * [FAQ] (FAQ)
+  * [FAQ] (https://github.com/Virtual-Universe/Virtual-Universe/wiki/FAQ)
   * [Meet the team] (Second-Galaxy-Development-Team)
 * User Guide
   * [User Guide] (User-Guide)
