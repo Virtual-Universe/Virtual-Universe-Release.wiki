@@ -11,7 +11,8 @@
   * [FAQ](FAQ)
   * [Meet the team](Second-Galaxy-Development-Team)
 * User Guide
-  * [User Guide] (User-Guide)
+  * [User Guide](User-Guide)
+  * [Console Commands](Console-Commands)
 * Virtual Universe Scripting Wiki
 * Reporting a problem
 * Future
