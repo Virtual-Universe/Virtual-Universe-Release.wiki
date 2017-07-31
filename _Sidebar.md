@@ -7,7 +7,7 @@
 * Development Guide
   * [Development Team Standards] (Development-Standards)
 * Frequently Asked Questions
-  * [F.A.Q.] (FAQ)
+  * [FAQ] (FAQ)
   * [Meet the team] (Second-Galaxy-Development-Team)
 * User Guide
   * [User Guide] (User-Guide)
