@@ -5,7 +5,7 @@
 * Running
 * Downloads
 * Development Guide
-  * [Development Team Standards] (Development-Standards)
+  * [Development Standards](Development-Standards)
 * Frequently Asked Questions
   * [FAQ](FAQ)
   * [Meet the team](Second-Galaxy-Development-Team)
