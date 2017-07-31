@@ -50,5 +50,6 @@ These commands are for the region console.  (They also work in standalone mode)
 | delete region       | Deletes a region from the grid     |
 | load oar            | Loads a region archive file        |
 | save oar            | Saves a region archive file        |
+| show presence       | Shows all avatars in each region   |
 | terrain fill        | fills terrain to a certain height  |
 | update region info  | Updates the info of a region       |
