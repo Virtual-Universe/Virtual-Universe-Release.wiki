@@ -1,5 +1,6 @@
 * [Home](Home)
-* [Changelog] {Changelog)
+* Change Logs
+  * [Changelog](Changelog)
 * [Installation](Installation)
 * [Configuration](Configuration)
 * Running
