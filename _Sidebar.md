@@ -3,6 +3,7 @@
   * [Changelog](Changelog)
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Current Development Pipeline](Development)
 * Running
 * Downloads
 * Development Guide
